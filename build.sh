@@ -13,7 +13,7 @@ for app in collabx finora; do
     cd "$app"; rm -rf build; mkdir -p build/gen build/classes build/dex
     "$AAPT2" compile --dir res -o build/res.zip
     "$AAPT2" link -I "$JAR" --manifest AndroidManifest.xml -o build/base.apk --java build/gen build/res.zip
-    javac -source 11 -target 11 -classpath "$JAR" -d build/classes $(find src build/gen -name '*.java')
+    javac -Xlint:-options -source 11 -target 11 -classpath "$JAR" -d build/classes $(find src build/gen -name '*.java')
     "$D8" --release --min-api 24 --lib "$JAR" --output build/dex $(find build/classes -name '*.class')
     cp build/base.apk build/unsigned.apk && (cd build/dex && "$AAPT" add ../unsigned.apk classes.dex)
     "$ZIPALIGN" -f -p 4 build/unsigned.apk build/aligned.apk

@@ -9,7 +9,7 @@ Lightweight Android apps (WebView wrappers) for my two web projects, so they can
 
 ## Features
 
-- Full-screen app experience with themed status/navigation bars
+- Full-screen app experience; the status and navigation bars follow the app's day/night theme
 - Hardware back button navigates inside the app
 - File uploads supported (for CollabX file sharing)
 - **Works offline** after the first start: the whole app, including its backend, runs on the phone
@@ -20,7 +20,7 @@ Lightweight Android apps (WebView wrappers) for my two web projects, so they can
 
 Download the APK on an Android phone, open it, and allow "Install unknown apps" when prompted. The first start needs internet to download the app (about 1 MB); after that it works offline.
 
-> **Updating from version 1.0?** Version 2.0 is signed with a new key, so Android will not install it over the old app. Uninstall the old app first, then install the new APK.
+> **Updating from version 2.0?** Just install the new APK over it. **Updating from version 1.0?** Version 2.0 and later are signed with a new key, so Android will not install it over the old app. Uninstall the old app first, then install the new APK.
 
 ## Build from source
 
